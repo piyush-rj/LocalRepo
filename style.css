@@ -1,3 +1,73 @@
 p{
   color: red;
 }
+
+#command-menu-trigger {
+  font-size: 14px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.command-menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 15vh;
+  z-index: 1000;
+}
+
+.command-menu-overlay[hidden] {
+  display: none;
+}
+
+.command-menu {
+  width: 100%;
+  max-width: 480px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+.command-menu-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 16px;
+  font-size: 16px;
+  border: none;
+  border-bottom: 1px solid #eee;
+  outline: none;
+}
+
+.command-menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 4px 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.command-menu-list li {
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #222;
+}
+
+.command-menu-list li[aria-selected="true"],
+.command-menu-list li:hover {
+  background: #f0f0f0;
+}
+
+.command-menu-list .command-menu-empty {
+  color: #888;
+  cursor: default;
+}
+
+.command-menu-list .command-menu-empty:hover {
+  background: transparent;
+}
